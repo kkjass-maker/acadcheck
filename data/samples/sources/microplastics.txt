@@ -1,0 +1,13 @@
+Microplastic Retention in Freshwater Sediments: A Mesocosm Study
+
+Abstract. Microplastic particles are now routinely detected in freshwater sediments, yet the processes that determine whether particles are retained or resuspended remain poorly quantified. We report a twelve-week mesocosm experiment that tracked the deposition of polyethylene fragments and polyester microfibres under controlled flow conditions.
+
+Introduction. Particles entering a river network may travel long distances before settling, and sediment beds can act as both temporary sinks and secondary sources. Because sediment disturbance is common in shallow lakes, retention estimates derived from still-water experiments may overstate long-term storage.
+
+Methods. Twelve sediment trays were placed in three flow lanes and seeded with a known mass of dyed microfibres. Sediment cores were sampled every two weeks, and fibres were counted under polarised light microscopy.
+
+Results. Retention increased with the fraction of fine sediment and decreased sharply once near-bed velocity exceeded the critical threshold for the bed material. Polyester fibres were retained more readily than polyethylene fragments of comparable size, which we attribute to differences in shape and surface roughness rather than to density alone.
+
+Discussion. The results imply that sediment management aimed at reducing resuspension should focus on flow regulation during periods of low biological activity, when fine sediment is most easily mobilised.
+
+Conclusion. Retention of microplastics in freshwater sediments is highly sensitive to small changes in near-bed flow, and future monitoring should record velocity alongside particle counts.

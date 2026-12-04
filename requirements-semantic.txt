@@ -1,0 +1,5 @@
+# Optional: semantic similarity via sentence embeddings.
+# Install with:  .venv/bin/pip install -r requirements-semantic.txt
+# The app runs without these; semantic detection is then reported as "unavailable".
+-r requirements.txt
+sentence-transformers>=3.0

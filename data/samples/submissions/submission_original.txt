@@ -1,0 +1,13 @@
+Attention Efficiency in Small Language Models
+
+This essay considers how small research teams can train useful language models without access to large accelerator clusters. The argument is that careful measurement of attention cost matters more than the headline size of a model.
+
+Transformer attention compares every token with every other token, and that comparison grows with the square of the sequence length. For a team with two modest graphics cards, the consequence is practical rather than theoretical: long documents must be split, batches must be small, and experiments must be repeated less often than one would like.
+
+Three approximations are worth considering. A fixed local window is cheap and predictable, but it cannot represent relationships between distant parts of a document. A low-rank projection reduces the cost of each comparison and keeps the full context, although it compresses information in ways that are hard to inspect. A learned block-sparse pattern sits between the two: it keeps most of the context while spending less memory on comparisons that are unlikely to matter.
+
+The choice between these options should follow the task rather than the benchmark. A classification task may tolerate aggressive compression, while a summarisation task may need a wider view of the document. Evaluating on the distribution of work that the model will actually see is more informative than comparing scores on a single public leaderboard.
+
+Finally, the essay argues for transparency about cost. Reporting training hours, memory use and sequence length alongside accuracy would let small teams judge whether a published method is genuinely usable in their setting. Efficiency claims that omit these details are difficult to reproduce and easy to overstate.
+
+The conclusion is that modest, well-documented approximations can make language modelling accessible to smaller institutions, provided that the evaluation reflects the work those institutions actually do.

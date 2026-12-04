@@ -1,0 +1,13 @@
+Urban Heat Islands and Adaptive Cooling Strategies in Mid-Size Cities
+
+Abstract. Surface temperatures in mid-size cities increasingly exceed those of the surrounding countryside, a pattern usually described as the urban heat island effect. Although the drivers of this effect are well documented, comparatively little is known about how smaller municipalities adapt their public spaces in response. This study examines surface temperature records and municipal planning documents from fourteen mid-size cities between 2014 and 2020.
+
+Introduction. Cities modify the energy balance of the landscape through impervious surfaces, reduced vegetation cover and waste heat from buildings and vehicles. The resulting temperature difference is largest at night, when stored heat is released slowly from asphalt and masonry. For mid-size cities the problem is complicated by limited planning capacity and by budgets that are spread across ageing infrastructure.
+
+Methods. We combined satellite-derived land surface temperature with street-level measurements collected during three summer campaigns. Planning documents were coded for cooling measures such as tree canopy targets, reflective roofing incentives and the conversion of vacant lots into parks.
+
+Results. Cities that expanded tree canopy by more than eight percent recorded a measurable reduction in night-time surface temperature. Reflective roofing produced smaller but consistent effects, while the conversion of vacant lots showed the strongest local cooling of any single intervention.
+
+Discussion. The evidence suggests that adaptation in mid-size cities depends less on ambitious engineering than on sustained maintenance of vegetation and on the coordination of departments that rarely share data. Municipalities that treated shade as infrastructure achieved more than those that treated it as amenity.
+
+Conclusion. Small, cumulative interventions outperform single large projects in cities with limited resources, provided that canopy targets are protected in subsequent budget cycles.

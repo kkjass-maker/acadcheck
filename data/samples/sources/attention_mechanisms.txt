@@ -1,0 +1,13 @@
+Efficient Attention Mechanisms for Low-Resource Language Models
+
+Abstract. Transformer models achieve strong results on many language tasks, but their quadratic attention cost makes training impractical on small hardware. We compare three sparse attention variants under an identical training budget.
+
+Introduction. Self-attention relates every token to every other token, which is powerful but expensive. For researchers without large accelerator clusters, the practical question is not whether approximation loses quality but how much quality is lost per unit of compute.
+
+Methods. We trained four small models on the same corpus: a full-attention baseline, a fixed local window, a learned block-sparse pattern, and a low-rank approximation. All models used the same tokenizer, optimiser and learning-rate schedule.
+
+Results. The fixed local window trained fastest but degraded performance on tasks that require long-range dependencies. The learned block-sparse pattern recovered most of the baseline quality at roughly half the memory cost. The low-rank variant performed well on classification and poorly on generation.
+
+Discussion. Sparse attention is most useful when the target task tolerates limited context. Practitioners should evaluate on the task distribution rather than assume that efficiency gains transfer to every workload.
+
+Conclusion. A learned block-sparse attention pattern gives the best trade-off for low-resource settings, provided that training and evaluation share the same sequence length.

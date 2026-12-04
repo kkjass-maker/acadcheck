@@ -1,0 +1,13 @@
+Resilience in Regional Food Supply Chains after Extreme Weather Events
+
+Abstract. Extreme weather increasingly disrupts regional food distribution, yet resilience is usually measured at the level of individual firms rather than networks. This paper develops a network measure and applies it to three flood events.
+
+Introduction. A food supply chain is a network of producers, processors, distributors and retailers. When a single node fails, the consequences depend less on the size of that node than on the number of alternative paths that connect producers to consumers.
+
+Methods. We reconstructed regional supply networks from shipping records and interviewed twenty-two logistics managers after each event.
+
+Results. Networks with diversified distribution routes recovered roughly twice as quickly as networks organised around a single regional hub. Firms that shared cold storage capacity continued to operate during the disruption, while firms that relied on just-in-time delivery lost most of their throughput within four days.
+
+Discussion. Resilience is therefore a property of relationships between firms, not only of the resources held by each firm. Policy that subsidises individual stockpiles may be less effective than policy that supports shared infrastructure.
+
+Conclusion. Regional food systems should be assessed as networks, and investments in shared logistics capacity should be prioritised over firm-level inventory requirements.
